@@ -6,3 +6,6 @@ __pycache__/
 qf-web/node_modules/
 qf-web/public/
 qf-web/.quartz-cache/
+
+# Retos dinamicos (archivos temporales de practica)
+retos/.tmp/
